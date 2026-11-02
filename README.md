@@ -184,6 +184,11 @@ the site matrix, `Σ_{i ∋ u} κ_i |S_i|`, and of the harmonic chain; and the i
 the least `F`-bound with the `F`-norm of B. Nachtergaele, R. Sims and A. Young (2019), when
 each support carries one term.
 
+## Acknowledgement
+
+E.T. acknowledges support from the Alexander von Humboldt Foundation through the Humboldt Research
+Fellowship. This work has been supported by Klaus Tschira Foundation.
+
 ## Citation and licence
 
 Erickson Tjoa, *LocalityLean: Lieb–Robinson bounds for quantum lattice systems in Lean*, 2026,
