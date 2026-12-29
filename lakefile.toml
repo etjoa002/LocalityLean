@@ -2,6 +2,8 @@ name = "LocalityLean"
 version = "0.1.0"
 keywords = ["math", "quantum", "lieb-robinson", "lattice-systems", "operator-algebras"]
 defaultTargets = ["LocalityLean"]
+# The files keep the older format, without `module` headers; Mathlib would warn at each of them.
+allowNonModules = true
 
 [leanOptions]
 pp.unicode.fun = true
@@ -9,28 +11,28 @@ relaxedAutoImplicit = false
 weak.linter.mathlibStandardSet = true
 maxSynthPendingDepth = 3
 
-# Versions: Lean v4.35.0-rc3, Mathlib c55e6e7, the sibling libraries at their rc3 commits.
+# Versions: Lean v4.37.1 and Mathlib v4.37.1, the sibling libraries at their commits for them.
 # They move together.
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.35.0-rc3"
+rev = "v4.37.1"
 
 # The foundation library: nets, regions and their orthogonality; at the commit LinearAQFT pins.
 [[require]]
 name = "LocalAlgebrasLean"
 git = "https://github.com/etjoa002/LocalAlgebrasLean"
-rev = "060af367814fd7fb05da03322e24890868e26178"
+rev = "853ea7c110770a2915dc287276a8a86c764bfb5e"
 
 [[require]]
 name = "LinearAQFT"
 git = "https://github.com/etjoa002/LinearAQFT"
-rev = "36540a74b0da66efe381d2637e77308cdc3374b8"
+rev = "483ae85f2e15cd473c8bb8faca8c08c1a9a6d0f9"
 
 [[require]]
 name = "BosonicLean"
 git = "https://github.com/etjoa002/BosonicLean"
-rev = "e2c2da8f31d4d85555c12cb1ef91957380e005b9"
+rev = "23f92f9c08a0d876bf1624ae117cfc555e23d2fd"
 
 [[lean_lib]]
 name = "LocalityLean"

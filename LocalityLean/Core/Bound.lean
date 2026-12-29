@@ -234,8 +234,7 @@ theorem continuous_coef (k : ℕ) : Continuous fun t => coef k t := by
 
 theorem continuous_truncBound (X Y : Set Λ) (n : ℕ) : Continuous (G.truncBound X Y n) := by
   unfold truncBound
-  exact continuous_const.mul ((continuous_finsetSum _ fun k _ =>
-    (continuous_coef k).mul continuous_const).add ((continuous_coef n).mul continuous_const))
+  fun_prop
 
 /-- `∫_0^t c_k(s) ds = c_{k+1}(t) / 2`. -/
 theorem integral_coef (k : ℕ) (t : ℝ) : ∫ s in (0 : ℝ)..t, coef k s = coef (k + 1) t / 2 := by
